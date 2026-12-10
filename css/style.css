@@ -1169,3 +1169,267 @@ footer {
     }
 
 }
+
+/* =========================================
+   中英文語言切換按鈕
+========================================= */
+.main-nav > ul > li > a.language-switch {
+    padding: 5px 10px;
+
+    border: 1px solid currentColor;
+    border-radius: 6px;
+
+    font-size: 0.9rem;
+    line-height: 1.5;
+
+    white-space: nowrap;
+}
+
+/* 語言切換按鈕不顯示底部動畫線條 */
+.main-nav > ul > li > a.language-switch::after {
+    display: none;
+}
+
+
+/* =========================================
+   英文版 Header 專屬樣式
+========================================= */
+html[lang="en"] .home-brand,
+html[lang="en"] .site-brand {
+    font-size: 1.2rem;
+
+    letter-spacing: 0;
+    line-height: 1.4;
+
+    white-space: normal;
+}
+
+html[lang="en"] .main-nav > ul {
+    align-items: center;
+
+    gap: 5px;
+}
+
+html[lang="en"] .main-nav > ul > li > a {
+    padding: 9px 12px;
+
+    font-size: 0.95rem;
+
+    white-space: nowrap;
+}
+
+/* 英文版語言切換按鈕 */
+html[lang="en"] .main-nav > ul > li > a.language-switch {
+    padding: 5px 10px;
+
+    font-size: 0.9rem;
+}
+
+
+/* =========================================
+   英文版研究成果下拉選單
+========================================= */
+html[lang="en"] .dropdown-content {
+    width: 245px;
+    min-width: 245px;
+
+    right: 0;
+    left: auto;
+}
+
+html[lang="en"] .dropdown-content a {
+    white-space: normal;
+}
+
+
+/* =========================================
+   英文版首頁主視覺
+========================================= */
+
+/* 實驗室英文名稱 */
+html[lang="en"] .home-hero-content h2 {
+    font-size: clamp(1.2rem, 3.5vw, 3.2rem);
+
+    line-height: 1.3;
+    letter-spacing: 0;
+
+    white-space: normal;
+}
+
+/* 機械工程學系英文名稱 */
+html[lang="en"] .home-hero-content p {
+    font-size: clamp(0.9rem, 2vw, 1.65rem);
+
+    line-height: 1.4;
+
+    margin-bottom: 6px;
+}
+
+
+/* =========================================
+   英文版首頁卡片
+========================================= */
+html[lang="en"] .card {
+    min-width: 0;
+}
+
+/* 相關網站按鈕允許自動換行 */
+html[lang="en"] .text-only-card > div {
+    width: 100%;
+
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* 避免英文名稱過長造成按鈕超出卡片 */
+html[lang="en"] .text-only-card .btn-more {
+    max-width: 100%;
+
+    white-space: normal;
+    text-align: center;
+}
+
+
+/* =========================================
+   英文版建置期間的暫時提示
+========================================= */
+html[lang="en"] .translation-note {
+    margin: 0 0 25px 0;
+
+    color: #64748b;
+    font-size: 0.9rem;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   英文版平板及較小螢幕 Header
+========================================= */
+@media screen and (max-width: 1050px) {
+
+    html[lang="en"] .home-header-inner,
+    html[lang="en"] .site-header-inner {
+        width: 100%;
+        height: auto;
+
+        padding: 10px 16px;
+
+        flex-direction: column;
+        align-items: center;
+
+        gap: 6px;
+    }
+
+    html[lang="en"] .home-brand,
+    html[lang="en"] .site-brand {
+        text-align: center;
+    }
+
+    html[lang="en"] .main-nav > ul {
+        justify-content: center;
+    }
+
+}
+
+
+/* =========================================
+   英文版手機 Responsive Design
+========================================= */
+@media screen and (max-width: 768px) {
+
+    /* -----------------------------------------
+       實驗室英文名稱
+    ----------------------------------------- */
+    html[lang="en"] .home-brand,
+    html[lang="en"] .site-brand {
+        font-size: clamp(0.85rem, 3.5vw, 1.15rem);
+
+        letter-spacing: 0;
+        text-align: center;
+    }
+
+
+    /* -----------------------------------------
+       英文版導覽列
+    ----------------------------------------- */
+    html[lang="en"] .main-nav {
+        position: relative;
+    }
+
+    html[lang="en"] .main-nav > ul {
+        flex-wrap: wrap;
+        justify-content: center;
+
+        gap: 2px;
+    }
+
+    html[lang="en"] .main-nav > ul > li > a {
+        padding: 6px 4px;
+
+        font-size: 0.75rem;
+    }
+
+
+    /* -----------------------------------------
+       英文版下拉選單
+    ----------------------------------------- */
+
+    /* 避免英文下拉選單超出手機畫面 */
+    html[lang="en"] .main-nav > ul > li.dropdown {
+        position: static;
+    }
+
+    html[lang="en"] .dropdown-content {
+        top: 100%;
+        right: 0;
+        left: auto;
+    }
+
+
+    /* -----------------------------------------
+       英文版首頁主視覺
+    ----------------------------------------- */
+    html[lang="en"] .home-hero-content {
+        top: 44%;
+        width: 94%;
+    }
+
+    /* 實驗室英文名稱 */
+    html[lang="en"] .home-hero-content h2 {
+        margin-bottom: 6px;
+
+        font-size: clamp(1rem, 4.5vw, 1.6rem);
+        line-height: 1.3;
+
+        white-space: normal;
+    }
+
+    /* 機械工程學系英文名稱 */
+    html[lang="en"] .home-hero-content p {
+        margin-bottom: 4px;
+
+        font-size: clamp(0.7rem, 3vw, 0.9rem);
+    }
+
+    /* 中央大學英文名稱 */
+    html[lang="en"] .home-hero-content span {
+        font-size: 0.8rem;
+    }
+
+}
+
+
+/* =========================================
+   中英文手機版語言切換按鈕
+========================================= */
+@media screen and (max-width: 768px) {
+
+    .main-nav > ul > li > a.language-switch,
+    html[lang="en"] .main-nav > ul > li > a.language-switch {
+        padding: 4px 6px;
+
+        font-size: 0.75rem;
+    }
+
+}
