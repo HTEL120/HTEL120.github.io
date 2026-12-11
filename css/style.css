@@ -60,6 +60,7 @@ header {
     padding: 0;
     display: flex;
     justify-content: center;
+    align-items: center; /* 所有導覽選項垂直置中 */
     gap: 10px; /* 增加按鈕之間的呼吸空間 */
 }
 
