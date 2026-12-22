@@ -1208,13 +1208,13 @@ html[lang="en"] .site-brand {
 html[lang="en"] .main-nav > ul {
     align-items: center;
 
-    gap: 5px;
+    gap: 10px; /* 增加選單之間的距離，與中文版一致 */
 }
 
 html[lang="en"] .main-nav > ul > li > a {
-    padding: 9px 12px;
+    padding: 9px 20px; /* 增加按鈕左右內距，避免選單過於集中 */
 
-    font-size: 0.95rem;
+    font-size: 1.05rem; /* 與中文版導覽列字體大小一致 */
 
     white-space: nowrap;
 }
