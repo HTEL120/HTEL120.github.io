@@ -1366,6 +1366,8 @@ html[lang="en"] .translation-note {
     }
 
     html[lang="en"] .main-nav > ul > li > a {
+        position: relative; /* 讓底部動畫線條以按鈕本身為定位基準 */
+
         padding: 6px 4px;
 
         font-size: 0.75rem;
